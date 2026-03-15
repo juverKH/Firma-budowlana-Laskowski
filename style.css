@@ -1,0 +1,338 @@
+@import url('https://fonts.googleapis.com/css2?family=TASA+Orbiter:wght@400..800&display=swap');
+
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+    font-family: "TASA Orbiter", sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+#lista {
+    display: none;
+    position: absolute;
+    background-color: rgb(39, 37, 37);
+    height: 430px;
+    width: 200px;
+    border-radius: 5%;
+    position: absolute;
+    
+}
+
+#lista a:hover {
+    color: white;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    background-color: rgb(39, 37, 37);
+    height: 150px;
+    width: 79.84%;
+    float: left;
+}
+
+.logo {
+    width: 384px;
+    height: 150px;
+    float: left;
+    background: linear-gradient(to right, black, rgb(39, 37, 37));
+}
+
+
+.header ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.header li {
+    list-style-type: none;
+    padding: 50px;
+}
+.header a {
+    color: rgb(168, 168, 168);
+    text-decoration: none;
+    
+}
+
+.header a:hover {
+    color: white;
+}
+
+
+
+
+
+.main{
+    width: 100%;
+}
+
+
+
+/* ABOUT */
+
+.about{
+    padding:100px 15%;
+    text-align:center;
+    background:#f5f5f5;
+}
+
+.about h2{
+    font-size:40px;
+    margin-bottom:20px;
+}
+
+.about p{
+    font-size:18px;
+    line-height:1.6;
+}
+
+
+
+/* SERVICES */
+
+.services{
+    padding:100px 10%;
+    background:white;
+}
+
+.services h2{
+    text-align:center;
+    font-size:40px;
+    margin-bottom:60px;
+}
+
+.services-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:40px;
+}
+
+.service-card{
+    background:#f5f5f5;
+    padding:40px;
+    text-align:center;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.service-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+.service-card img{
+    width:70px;
+    margin-bottom:20px;
+}
+
+
+
+/* STATYSTYKI */
+
+.stats{
+    background:rgb(39,37,37);
+    color:white;
+    display:flex;
+    justify-content:center;
+    gap:150px;
+    padding:80px;
+    text-align:center;
+}
+
+.stat h2{
+    font-size:50px;
+}
+
+.stat p{
+    color:rgb(168,168,168);
+}
+
+
+
+/* CTA */
+
+.cta{
+    padding:100px;
+    text-align:center;
+    background:#f5f5f5;
+}
+
+.cta h2{
+    font-size:40px;
+    margin-bottom:20px;
+}
+
+.cta a{
+    display:inline-block;
+    margin-top:30px;
+    padding:15px 50px;
+    background:rgb(39,37,37);
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+    border-radius:5px;
+    transition:0.3s;
+}
+
+.cta a:hover{
+    background:black;
+}
+
+
+.footer {
+    clear: both;
+    width: 100%;
+    height: 400px;
+}
+.dane, .skroty, .kontakt,.social{
+    
+    width: 25%;
+    height: 400px;
+    float: left;
+}
+
+.pgr {
+    clear: both;
+    width: 100%;
+    height: 50px;
+    background: black;
+    color: rgb(168, 168, 168);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cr {
+    float: left;
+    width: 33%;
+}
+
+.autor {
+    float: left;
+    width: 33%;
+    text-align: center;
+    
+}
+
+.pp {
+    width: 33%;
+    float: right;
+    text-align: right;
+    
+}
+.pp a{
+    text-decoration: none;
+    color: rgb(168, 168, 168);
+}
+.pp a:hover {
+    color: white;
+}
+
+.dane {
+    background: linear-gradient(to right, black, rgb(31, 30, 30));
+    color: rgb(168, 168, 168);
+}
+
+.d {
+    padding: 30px;
+}
+
+
+
+
+
+
+.skroty{
+    background: linear-gradient(to right, rgb(31, 30, 30), rgb(39, 37, 37));
+    
+}
+
+.skroty a {
+    text-decoration: none;
+    display: block;
+    color: rgb(168, 168, 168);
+    padding: 10px;
+}
+
+.skroty a:hover {
+    color: white;
+}
+
+.skroty h3 {
+    color: rgb(168, 168, 168);
+    padding: 10px;
+}
+
+.hiper {
+    justify-content: center;
+    padding-top: 20px;
+}
+
+
+
+
+
+
+
+
+
+.kontakt {
+    background: linear-gradient(to right, rgb(39, 37, 37), rgb(39, 37, 37));
+    color: rgb(168, 168, 168);
+    
+}
+.kontakt h3 {
+    display: flex;
+    padding-bottom: 20px;
+}
+.kontakt a{
+    color: rgb(168, 168, 168);
+    text-decoration: none;
+    padding: 20px;
+}
+
+.kontakt a:hover {
+    color: white;
+}
+
+.con {
+    padding: 30px;
+    display: block;
+    
+}
+
+.logoFB, .logoIG {
+   filter: brightness(0) invert(1);
+}
+
+.social h3 {
+    color: rgb(168, 168, 168);
+    padding-top: 30px;
+    display: flex;
+}
+
+.sc {
+    padding-top: 25px;
+}
+
+
+.sc a{
+    text-decoration: none;
+    color: rgb(168, 168, 168);
+    padding: 20px;
+    
+    
+    
+}
+
+.sc a:hover {
+    color: white;
+}
+.social {
+    background-color: rgb(39, 37, 37);
+}
+
